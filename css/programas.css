@@ -1,0 +1,133 @@
+/* ============================================= */
+/* PROGRAMAS PRÓPRIOS - Softwares da NogDados     */
+/* ============================================= */
+/* Cards com os programas desenvolvidos pela       */
+/* empresa: Siscom, Rural Control, etc.           */
+/* ============================================= */
+
+.programas {
+  position: relative;
+  background: linear-gradient(180deg, #0a0a0a, #0e0e0e, #0a0a0a);
+  overflow: hidden;
+}
+
+/* Efeito de brilho no fundo */
+.programas-glow-fundo {
+  position: absolute;
+  top: 20%;
+  right: -100px;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(10, 77, 155, 0.08) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+/* Grid: 2 colunas para os programas */
+.programas-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+/* Card de cada programa */
+.programa-card {
+  padding: 36px;
+  position: relative;
+  overflow: hidden;
+}
+
+.programa-card:hover {
+  border-color: rgba(29, 161, 242, 0.45);
+  box-shadow: 0 0 40px rgba(29, 161, 242, 0.1), 0 12px 40px rgba(0, 0, 0, 0.3);
+  transform: translateY(-5px);
+}
+
+/* Cabeçalho do card (ícone + nome) */
+.programa-cabecalho {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+/* Ícone do programa */
+.programa-icone {
+  width: 64px;
+  height: 64px;
+  flex-shrink: 0;
+  background: linear-gradient(135deg, rgba(10, 77, 155, 0.25), rgba(29, 161, 242, 0.12));
+  border: 1px solid rgba(29, 161, 242, 0.25);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--azul-claro);
+  transition: all 0.4s ease;
+}
+
+.programa-card:hover .programa-icone {
+  background: var(--gradiente-primario);
+  border-color: transparent;
+  color: #fff;
+  box-shadow: 0 0 25px rgba(29, 161, 242, 0.3);
+}
+
+.programa-card h3 {
+  font-family: var(--fonte-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--branco);
+  margin-bottom: 2px;
+  transition: color 0.3s ease;
+}
+
+.programa-card:hover h3 {
+  color: var(--azul-claro);
+}
+
+/* Subtítulo/tagline do programa */
+.programa-tagline {
+  font-size: 0.78rem;
+  color: var(--azul-claro);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  opacity: 0.8;
+}
+
+/* Descrição do programa */
+.programa-desc {
+  font-size: 0.9rem;
+  color: var(--cinza-claro);
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+/* Tags de funcionalidades */
+.programa-funcionalidades {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.programa-func {
+  padding: 6px 14px;
+  background: rgba(29, 161, 242, 0.06);
+  border: 1px solid rgba(29, 161, 242, 0.15);
+  border-radius: 8px;
+  font-size: 0.77rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.75);
+  transition: all 0.3s ease;
+}
+
+.programa-card:hover .programa-func {
+  border-color: rgba(29, 161, 242, 0.3);
+  background: rgba(29, 161, 242, 0.1);
+}
+
+/* Botão de CTA */
+.programas-cta {
+  text-align: center;
+  margin-top: 48px;
+}

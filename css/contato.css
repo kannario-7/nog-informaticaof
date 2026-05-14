@@ -1,0 +1,165 @@
+/* ============================================= */
+/* CONTATO - Formulário e informações             */
+/* ============================================= */
+/* Grid com informações de contato à esquerda      */
+/* e formulário à direita                          */
+/* ============================================= */
+
+.contato {
+  background: linear-gradient(180deg, #0a0a0a, #0d0d0d);
+}
+
+/* Grid: 2 colunas (info e formulário) */
+.contato-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+/* --- CARDS DE INFORMAÇÃO --- */
+.info-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.info-card {
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  cursor: pointer;
+}
+
+.info-card:hover {
+  border-color: rgba(29, 161, 242, 0.3);
+  transform: translateX(4px);
+}
+
+/* Ícone da informação */
+.info-icone {
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(10, 77, 155, 0.2), rgba(29, 161, 242, 0.1));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--azul-claro);
+}
+
+.info-rotulo {
+  font-size: 0.75rem;
+  color: var(--cinza-claro);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 2px;
+}
+
+.info-valor {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--branco);
+}
+
+/* --- REDES SOCIAIS --- */
+.redes-sociais {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.rede-social {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: rgba(29, 161, 242, 0.08);
+  border: 1px solid rgba(29, 161, 242, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--azul-claro);
+  transition: all 0.3s ease;
+}
+
+.rede-social:hover {
+  background: var(--gradiente-primario);
+  color: #fff;
+  border-color: transparent;
+  transform: translateY(-3px);
+}
+
+/* --- MAPA --- */
+.contato-mapa {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--vidro-borda);
+}
+
+/* --- FORMULÁRIO --- */
+.contato-formulario {
+  padding: 36px;
+}
+
+.contato-formulario h3 {
+  font-family: var(--fonte-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--branco);
+  margin-bottom: 24px;
+}
+
+/* Grupo de campo (input ou textarea) */
+.form-grupo {
+  margin-bottom: 16px;
+  flex: 1;
+}
+
+/* Linha com 2 campos lado a lado */
+.form-linha {
+  display: flex;
+  gap: 16px;
+}
+
+/* Estilo dos inputs e textarea */
+.form-grupo input,
+.form-grupo textarea {
+  width: 100%;
+  padding: 14px 18px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(29, 161, 242, 0.15);
+  border-radius: 10px;
+  color: var(--branco);
+  font-family: var(--fonte-primaria);
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+  outline: none;
+}
+
+/* Campo em foco (selecionado) */
+.form-grupo input:focus,
+.form-grupo textarea:focus {
+  border-color: var(--azul-claro);
+  box-shadow: 0 0 20px rgba(29, 161, 242, 0.1);
+}
+
+/* Placeholder (texto de dica) */
+.form-grupo input::placeholder,
+.form-grupo textarea::placeholder {
+  color: rgba(255, 255, 255, 0.3);
+}
+
+/* Textarea (campo de mensagem) */
+.form-grupo textarea {
+  resize: vertical;          /* Permite redimensionar na vertical */
+  min-height: 120px;
+}
+
+/* Botão de enviar */
+.form-enviar {
+  width: 100%;
+  justify-content: center;
+  font-size: 0.95rem;
+}

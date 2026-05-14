@@ -1,0 +1,123 @@
+/* ============================================= */
+/* SOBRE - Seção institucional da empresa         */
+/* ============================================= */
+/* História, missão, visão e valores              */
+/* ============================================= */
+
+.sobre {
+  background: var(--gradiente-escuro);
+}
+
+/* Grid com 2 colunas: história à esquerda, valores à direita */
+.sobre-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+/* --- CARD DE HISTÓRIA --- */
+.historia-card {
+  padding: 40px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Linha de acento azul no topo do card */
+.historia-acento {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--gradiente-primario);
+}
+
+.historia-card h3 {
+  font-family: var(--fonte-display);
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--branco);
+  margin-bottom: 18px;
+}
+
+.historia-card p {
+  font-size: 0.92rem;
+  color: var(--cinza-claro);
+  line-height: 1.8;
+  margin-bottom: 14px;
+}
+
+/* Destaques da história (ícone + texto) */
+.historia-destaques {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.historia-destaque {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.destaque-icone {
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+  border-radius: 10px;
+  background: rgba(29, 161, 242, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--azul-claro);
+}
+
+/* --- CARDS DE VALORES (Missão, Visão, Valores) --- */
+.sobre-valores {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.valor-card {
+  padding: 24px;
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.valor-card:hover {
+  border-color: rgba(29, 161, 242, 0.3);
+  transform: translateY(-3px);
+}
+
+.valor-icone {
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(10, 77, 155, 0.2), rgba(29, 161, 242, 0.1));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--azul-claro);
+}
+
+.valor-card h4 {
+  font-family: var(--fonte-display);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--branco);
+  margin-bottom: 6px;
+}
+
+.valor-card p {
+  font-size: 0.87rem;
+  color: var(--cinza-claro);
+  line-height: 1.6;
+}

@@ -1,0 +1,82 @@
+/* ============================================= */
+/* DEPOIMENTOS - Avaliações de clientes           */
+/* ============================================= */
+/* Cards com texto, estrelas e dados do autor      */
+/* Para adicionar mais depoimentos, copie um card  */
+/* no HTML e altere os textos                      */
+/* ============================================= */
+
+.depoimentos {
+  background: linear-gradient(180deg, #0d0d0d, #0a0a0a);
+}
+
+/* Grid: 3 colunas */
+.depoimentos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+/* Card do depoimento */
+.depoimento-card {
+  padding: 32px;
+}
+
+.depoimento-card:hover {
+  border-color: rgba(29, 161, 242, 0.3);
+  transform: translateY(-4px);
+}
+
+/* Estrelas de avaliação (douradas) */
+.estrelas {
+  color: #f59e0b;       /* Cor dourada das estrelas */
+  font-size: 1rem;
+  letter-spacing: 2px;
+  margin-bottom: 16px;
+}
+
+/* Texto do depoimento */
+.depoimento-texto {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.7;
+  font-style: italic;
+  margin-bottom: 24px;
+}
+
+/* Container do autor (avatar + nome) */
+.depoimento-autor {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-top: 1px solid rgba(29, 161, 242, 0.1);
+  padding-top: 18px;
+}
+
+/* Avatar com iniciais */
+.autor-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: var(--gradiente-primario);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: #fff;
+}
+
+/* Nome do autor */
+.autor-nome {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--branco);
+}
+
+/* Cargo/profissão do autor */
+.autor-cargo {
+  font-size: 0.78rem;
+  color: var(--cinza-claro);
+  margin-top: 2px;
+}

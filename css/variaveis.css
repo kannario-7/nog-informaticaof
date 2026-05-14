@@ -1,0 +1,58 @@
+/* ============================================= */
+/* VARIÁVEIS GLOBAIS - CORES, FONTES E EFEITOS   */
+/* ============================================= */
+/* Altere aqui para mudar as cores do site todo   */
+/* Todas as seções usam estas variáveis           */
+/* ============================================= */
+
+:root {
+  /* --- CORES PRINCIPAIS --- */
+  /* Azul escuro/tecnológico (cor principal da logo) */
+  --azul-primario: #0A4D9B;
+
+  /* Azul claro/neon (destaque e efeitos luminosos) */
+  --azul-claro: #1DA1F2;
+
+  /* Branco (textos e elementos claros) */
+  --branco: #FFFFFF;
+
+  /* Preto/Grafite (fundo principal do site) */
+  --preto: #111111;
+
+  /* Cinza escuro metalico (cards, bordas) */
+  --cinza-escuro: #2C2C2C;
+
+  /* Cinza médio (fundos secundários) */
+  --cinza-medio: #1a1a1a;
+
+  /* Cinza claro (textos secundários) */
+  --cinza-claro: #888888;
+
+  /* --- EFEITOS DE BRILHO (GLOW) --- */
+  /* Brilho azul suave (hover de cards) */
+  --brilho-azul: rgba(29, 161, 242, 0.3);
+
+  /* Brilho azul forte (botões e destaques) */
+  --brilho-azul-forte: rgba(29, 161, 242, 0.6);
+
+  /* --- GRADIENTES --- */
+  /* Gradiente principal (botões, ícones) */
+  --gradiente-primario: linear-gradient(135deg, #0A4D9B, #1DA1F2);
+
+  /* Gradiente do fundo escuro */
+  --gradiente-escuro: linear-gradient(180deg, #0a0a0a, #111111, #0a0a0a);
+
+  /* --- EFEITO VIDRO (GLASSMORPHISM) --- */
+  /* Fundo dos cards com transparência */
+  --vidro-fundo: rgba(17, 17, 17, 0.6);
+
+  /* Borda dos cards em vidro */
+  --vidro-borda: rgba(29, 161, 242, 0.15);
+
+  /* --- FONTES --- */
+  /* Fonte para textos gerais */
+  --fonte-primaria: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Fonte para títulos e destaques */
+  --fonte-display: 'Space Grotesk', 'Inter', sans-serif;
+}

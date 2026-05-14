@@ -1,0 +1,74 @@
+/* ============================================= */
+/* ESTILOS GLOBAIS - RESET E BASE DO SITE         */
+/* ============================================= */
+/* Reset CSS e estilos base aplicados a todo site  */
+/* Normalmente não precisa alterar este arquivo    */
+/* ============================================= */
+
+/* Remove margens e paddings padrão de todos os elementos */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Configuração base do HTML */
+html {
+  scroll-behavior: smooth; /* Scroll suave ao clicar nos links */
+  font-size: 16px;         /* Tamanho base da fonte */
+}
+
+/* Corpo da página */
+body {
+  font-family: var(--fonte-primaria);
+  background: var(--preto);
+  color: var(--branco);
+  line-height: 1.6;
+  overflow-x: hidden;       /* Impede scroll horizontal */
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Remove underline e herda cor dos links */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Remove estilo padrão de listas */
+ul {
+  list-style: none;
+}
+
+/* Faz imagens serem responsivas */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Container central - largura máxima do conteúdo */
+/* Altere max-width para aumentar/diminuir a largura */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  width: 100%;
+}
+
+/* Espaçamento padrão das seções */
+/* Altere o padding para mais/menos espaço entre seções */
+.secao-padding {
+  padding: 100px 0;
+}
+
+/* Esconde a barra de scroll customizada */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--preto);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--azul-primario);
+  border-radius: 3px;
+}

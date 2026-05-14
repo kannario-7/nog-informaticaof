@@ -1,0 +1,203 @@
+=============================================
+ NOGDADOS - SITE INSTITUCIONAL
+ Guia Completo de Edição em Português
+=============================================
+
+BEM-VINDO!
+Este é o site institucional da NogDados. 
+Todos os arquivos estão separados e comentados
+para que você possa editar facilmente.
+
+=============================================
+ COMO ABRIR O SITE NO SEU COMPUTADOR
+=============================================
+
+1. Extraia o ZIP em qualquer pasta
+2. Abra o arquivo "index.html" no navegador
+3. Pronto! O site aparece funcionando
+
+=============================================
+ ESTRUTURA DOS ARQUIVOS
+=============================================
+
+📁 Pasta principal
+│
+├── index.html .............. Página principal (todo o conteúdo)
+├── LEIA-ME.txt ............. Este arquivo de instruções
+├── favicon.svg ............. Ícone da aba do navegador
+│
+├── 📁 img/ ................. Imagens do site
+│   └── logo-nogdados.png ... Logo oficial da NogDados
+│
+├── 📁 css/ ................. Arquivos de estilo (visual)
+│   ├── variaveis.css ....... ⭐ CORES E FONTES (altere aqui para mudar tudo)
+│   ├── global.css .......... Estilos gerais e reset
+│   ├── componentes.css ..... Botões, cards e títulos reutilizáveis
+│   ├── navbar.css .......... Barra de navegação no topo
+│   ├── hero.css ............ Banner principal (primeiro que aparece)
+│   ├── sobre.css ........... Seção "Sobre a Empresa"
+│   ├── servicos.css ........ Seção "Serviços" (8 cards)
+│   ├── diferenciais.css .... Seção "Diferenciais" (números animados)
+│   ├── atendimento.css ..... Seção "Atendimento" (4 modalidades)
+│   ├── programas.css ....... Seção "Programas Próprios" (Siscom, etc.)
+│   ├── parceiros.css ....... Seção "Sistemas Parceiros"
+│   ├── galeria.css ......... Seção "Galeria de Fotos"
+│   ├── depoimentos.css ..... Seção "Depoimentos de Clientes"
+│   ├── contato.css ......... Seção "Contato" (formulário + mapa)
+│   ├── rodape.css .......... Rodapé do site
+│   ├── loader.css .......... Tela de carregamento
+│   ├── whatsapp.css ........ Botão flutuante do WhatsApp
+│   ├── animacoes.css ....... Animações e efeitos visuais
+│   └── responsivo.css ...... Adaptação para celular e tablet
+│
+└── 📁 js/ .................. Arquivos de programação
+    ├── principal.js ........ Funções do site (menu, scroll, formulário)
+    └── particulas.js ....... Partículas animadas do fundo
+
+
+=============================================
+ O QUE ALTERAR PRIMEIRO (IMPORTANTE!)
+=============================================
+
+1. NÚMERO DO WHATSAPP
+   Arquivo: index.html e js/principal.js
+   Procure por: 5500000000000
+   Troque pelo seu número real (com código do país)
+   Exemplo: 5511999999999
+
+2. INFORMAÇÕES DE CONTATO
+   Arquivo: index.html
+   Procure por: (00) 00000-0000  →  seu telefone
+   Procure por: contato@nogdados.com.br  →  seu e-mail
+   Procure por: Rua Exemplo, 123  →  seu endereço
+
+3. LINK DO GOOGLE MAPS
+   Arquivo: index.html
+   Procure o <iframe> na seção de Contato
+   Troque o src="" pelo link do seu endereço no Google Maps
+
+4. REDES SOCIAIS
+   Arquivo: index.html
+   Procure por: instagram.com/nogdados  →  seu Instagram
+   Procure por: facebook.com/nogdados  →  seu Facebook
+
+5. FOTOS DA GALERIA
+   Arquivo: index.html
+   Procure por: images.unsplash.com
+   Troque cada URL por fotos reais da sua empresa
+
+
+=============================================
+ COMO MUDAR AS CORES DO SITE
+=============================================
+
+Abra o arquivo: css/variaveis.css
+
+Lá dentro você encontra todas as cores:
+
+  --azul-primario: #0A4D9B    → Azul principal (mude para sua cor)
+  --azul-claro: #1DA1F2       → Azul neon/claro
+  --branco: #FFFFFF            → Branco
+  --preto: #111111             → Cor de fundo escura
+  --cinza-escuro: #2C2C2C     → Cinza dos detalhes
+
+Basta trocar o código da cor (ex: #0A4D9B) pela cor
+que você deseja. Todas as partes do site mudam juntas!
+
+Dica: Use o site https://colorhunt.co para escolher cores.
+
+
+=============================================
+ COMO MUDAR TEXTOS E CONTEÚDO
+=============================================
+
+Abra o arquivo: index.html
+
+Cada seção está claramente marcada com comentários:
+<!-- HERO - Seção principal -->
+<!-- SOBRE - Sobre a empresa -->
+<!-- SERVIÇOS - Cards de serviços -->
+...e assim por diante.
+
+Procure por "ALTERE" nos comentários para saber
+exatamente o que pode ser trocado.
+
+
+=============================================
+ COMO ADICIONAR UM NOVO SERVIÇO
+=============================================
+
+1. Abra index.html
+2. Encontre a seção <!-- SERVIÇOS -->
+3. Copie um bloco <div class="servico-card ...">
+4. Cole abaixo do último card
+5. Mude o texto do <h3> (nome do serviço)
+6. Mude o texto do <p> (descrição)
+7. Salve e atualize o navegador
+
+
+=============================================
+ COMO ADICIONAR UM NOVO DEPOIMENTO
+=============================================
+
+1. Abra index.html
+2. Encontre a seção <!-- DEPOIMENTOS -->
+3. Copie um bloco <div class="depoimento-card ...">
+4. Cole abaixo do último depoimento
+5. Mude o texto entre aspas
+6. Mude o nome e profissão
+7. Mude as iniciais no avatar
+
+
+=============================================
+ COMO TROCAR A LOGO
+=============================================
+
+1. Coloque sua nova logo na pasta img/
+2. Renomeie para logo-nogdados.png
+   (ou mude o nome no index.html onde aparece
+    src="img/logo-nogdados.png")
+
+
+=============================================
+ COMO PUBLICAR O SITE
+=============================================
+
+Para colocar o site online, você pode usar:
+
+1. HOSPEDAGEM SIMPLES (recomendado):
+   - Netlify (netlify.com) - Arraste a pasta e publique grátis
+   - Vercel (vercel.com) - Grátis para sites estáticos
+   - GitHub Pages - Grátis se tiver conta no GitHub
+
+2. HOSPEDAGEM TRADICIONAL:
+   - Envie todos os arquivos via FTP para seu servidor
+   - O arquivo index.html deve ficar na raiz
+
+
+=============================================
+ DÚVIDAS FREQUENTES
+=============================================
+
+P: Por que o site não carrega as imagens?
+R: Verifique se a pasta img/ está junto com o index.html
+
+P: Mudei algo e o site quebrou, o que fazer?
+R: Abra o Console do navegador (F12) para ver o erro.
+   Normalmente é um caractere faltando (", ;, }, etc.)
+
+P: Posso usar outro editor de texto?
+R: Sim! Recomendamos o VS Code (code.visualstudio.com)
+   É gratuito e destaca as cores do código.
+
+P: As partículas do fundo não aparecem?
+R: Verifique se o arquivo js/particulas.js está na
+   pasta correta e se o index.html está referenciando.
+
+
+=============================================
+ SUPORTE
+=============================================
+
+Dúvidas sobre o site? Entre em contato!
+Este site foi desenvolvido com carinho para a NogDados.

@@ -1,0 +1,86 @@
+/* ============================================= */
+/* ATENDIMENTO - Formas de atendimento            */
+/* ============================================= */
+/* Cards com as modalidades de atendimento         */
+/* Presencial, Remoto, Empresarial, WhatsApp      */
+/* ============================================= */
+
+.atendimento {
+  background: linear-gradient(180deg, #0a0a0a, #0d0d0d);
+}
+
+/* Grid: 4 colunas */
+.atend-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+/* Card de atendimento */
+.atend-card {
+  padding: 32px 24px;
+  text-align: center;
+  position: relative;
+}
+
+.atend-card:hover {
+  border-color: rgba(29, 161, 242, 0.4);
+  transform: translateY(-5px);
+  box-shadow: 0 0 40px rgba(29, 161, 242, 0.1);
+}
+
+/* Tag no canto superior (Presencial, Online, etc.) */
+.atend-tag {
+  display: inline-block;
+  padding: 4px 12px;
+  background: rgba(29, 161, 242, 0.08);
+  border: 1px solid rgba(29, 161, 242, 0.2);
+  border-radius: 20px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--azul-claro);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 18px;
+}
+
+/* Ícone do atendimento */
+.atend-icone {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 18px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(10, 77, 155, 0.2), rgba(29, 161, 242, 0.1));
+  border: 1px solid rgba(29, 161, 242, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--azul-claro);
+  transition: all 0.4s ease;
+}
+
+.atend-card:hover .atend-icone {
+  background: var(--gradiente-primario);
+  color: #fff;
+  border-color: transparent;
+}
+
+.atend-card h3 {
+  font-family: var(--fonte-display);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--branco);
+  margin-bottom: 10px;
+}
+
+.atend-card p {
+  font-size: 0.85rem;
+  color: var(--cinza-claro);
+  line-height: 1.6;
+}
+
+/* Botão CTA centralizado abaixo dos cards */
+.atend-cta {
+  text-align: center;
+  margin-top: 48px;
+}

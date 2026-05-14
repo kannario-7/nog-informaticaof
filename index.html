@@ -1,0 +1,1134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <!-- ============================================= -->
+  <!-- CONFIGURAÇÕES BÁSICAS DA PÁGINA               -->
+  <!-- Altere o título, descrição e palavras-chave    -->
+  <!-- para melhorar o SEO do seu site                -->
+  <!-- ============================================= -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="./img/logo-nogdados.png" />
+
+  <!-- TÍTULO - aparece na aba do navegador -->
+  <title>NogDados | Soluções em Tecnologia</title>
+
+  <!-- DESCRIÇÃO - aparece nos resultados do Google -->
+  <meta name="description"
+    content="NogDados - Informatizando sua Empresa. Soluções inteligentes em tecnologia, assistência técnica profissional, manutenção de computadores, suporte em TI, redes e soluções tecnológicas." />
+
+  <!-- PALAVRAS-CHAVE para buscadores -->
+  <meta name="keywords"
+    content="assistência técnica, informática, manutenção de computadores, suporte TI, redes, NogDados, Nog Informática" />
+  <meta name="author" content="NogDados" />
+
+  <!-- OPEN GRAPH - como o site aparece quando compartilhado no Facebook/WhatsApp -->
+  <meta property="og:title" content="NogDados - Informatizando sua Empresa" />
+  <meta property="og:description"
+    content="Assistência técnica profissional, manutenção e suporte especializado para empresas e clientes." />
+  <meta property="og:type" content="website" />
+
+  <!-- FONTES DO GOOGLE - Inter (textos) e Space Grotesk (títulos) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- ÍCONES - Biblioteca Lucide Icons (via CDN) -->
+  <link rel="stylesheet" href="https://unpkg.com/lucide-static@latest/font/lucide.css" />
+
+  <!-- ============================================= -->
+  <!-- ARQUIVOS CSS (ESTILOS)                         -->
+  <!-- Cada arquivo controla uma parte do visual      -->
+  <!-- ============================================= -->
+  <link rel="stylesheet" href="css/variaveis.css" /> <!-- Cores, fontes e variáveis globais -->
+  <link rel="stylesheet" href="css/global.css" /> <!-- Estilos gerais e reset -->
+  <link rel="stylesheet" href="css/componentes.css" /> <!-- Botões, cards, tags de seção -->
+  <link rel="stylesheet" href="css/navbar.css" /> <!-- Barra de navegação -->
+  <link rel="stylesheet" href="css/hero.css" /> <!-- Seção principal (banner) -->
+  <link rel="stylesheet" href="css/sobre.css" /> <!-- Seção Sobre a Empresa -->
+  <link rel="stylesheet" href="css/servicos.css" /> <!-- Seção de Serviços -->
+  <link rel="stylesheet" href="css/diferenciais.css" /> <!-- Seção de Diferenciais/Números -->
+  <link rel="stylesheet" href="css/atendimento.css" /> <!-- Seção de Atendimento -->
+  <link rel="stylesheet" href="css/programas.css" /> <!-- Seção Programas Próprios -->
+  <link rel="stylesheet" href="css/parceiros.css" /> <!-- Seção Sistemas Parceiros -->
+  <link rel="stylesheet" href="css/galeria.css" /> <!-- Seção Galeria de Fotos -->
+  <link rel="stylesheet" href="css/depoimentos.css" /> <!-- Seção Depoimentos -->
+  <link rel="stylesheet" href="css/contato.css" /> <!-- Seção de Contato -->
+  <link rel="stylesheet" href="css/rodape.css" /> <!-- Rodapé do site -->
+  <link rel="stylesheet" href="css/loader.css" /> <!-- Tela de carregamento -->
+  <link rel="stylesheet" href="css/whatsapp.css" /> <!-- Botão flutuante WhatsApp -->
+  <link rel="stylesheet" href="css/animacoes.css" /> <!-- Animações e efeitos -->
+  <link rel="stylesheet" href="css/responsivo.css" /> <!-- Adaptação para celular/tablet -->
+</head>
+
+<body>
+
+  <!-- ============================================= -->
+  <!-- LOADER - Tela de carregamento inicial          -->
+  <!-- Aparece enquanto o site carrega                -->
+  <!-- ============================================= -->
+  <div id="loader" class="loader">
+    <div class="loader-conteudo">
+      <img src="img/logo-nogdados.png" alt="NogDados" class="loader-logo" />
+      <div class="loader-spinner"></div>
+      <p class="loader-texto">Carregando...</p>
+    </div>
+  </div>
+
+  <!-- ============================================= -->
+  <!-- NAVBAR - Barra de navegação fixa no topo       -->
+  <!-- Para adicionar/remover links, edite os <a>     -->
+  <!-- ============================================= -->
+  <nav id="navbar" class="navbar">
+    <div class="navbar-container">
+      <!-- Logo -->
+      <a href="#hero" class="navbar-logo">
+        <img src="img/logo-nogdados.png" alt="NogDados" class="logo-img" />
+      </a>
+
+      <!-- Links de navegação -->
+      <div id="navbar-links" class="navbar-links">
+        <a href="#hero" class="nav-link">Início</a>
+        <a href="#sobre" class="nav-link">Sobre</a>
+        <a href="#servicos" class="nav-link">Serviços</a>
+        <a href="#diferenciais" class="nav-link">Diferenciais</a>
+        <a href="#programas" class="nav-link">Programas</a>
+        <a href="#parceiros" class="nav-link">Parceiros</a>
+        <a href="#galeria" class="nav-link">Galeria</a>
+        <a href="#depoimentos" class="nav-link">Depoimentos</a>
+        <a href="#contato" class="nav-link">Contato</a>
+        <!-- Botão de orçamento - ALTERE O NÚMERO DO WHATSAPP -->
+        <a href="https://wa.me/5575999981593" target="_blank" rel="noopener noreferrer" class="nav-cta">Orçamento</a>
+      </div>
+
+      <!-- Botão menu mobile (hambúrguer) -->
+      <button id="mobile-toggle" class="mobile-toggle" aria-label="Abrir menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============================================= -->
+  <!-- HERO - Seção principal / Banner                -->
+  <!-- Altere textos, botões e links do WhatsApp      -->
+  <!-- ============================================= -->
+  <section id="hero" class="hero">
+    <!-- Partículas de fundo (geradas via JS) -->
+    <canvas id="particulas-canvas" class="particulas-canvas"></canvas>
+    <!-- Efeitos de brilho -->
+    <div class="hero-glow hero-glow-1"></div>
+    <div class="hero-glow hero-glow-2"></div>
+
+    <div class="hero-conteudo">
+      <div class="hero-texto">
+        <!-- Badge / Etiqueta superior -->
+        <div class="hero-badge">
+          <span class="badge-ponto"></span>
+          NogDados — Informatizando sua Empresa
+        </div>
+
+        <!-- Título principal - ALTERE AQUI -->
+        <h1 class="hero-titulo">
+          Soluções <span class="texto-gradiente">Inteligentes</span> em Tecnologia
+        </h1>
+
+        <!-- Subtítulo - ALTERE AQUI -->
+        <p class="hero-subtitulo">
+          Assistência técnica profissional, manutenção e suporte especializado para empresas e clientes.
+        </p>
+
+        <!-- Botões de ação - ALTERE OS LINKS -->
+        <div class="hero-botoes">
+          <a href="#contato" class="btn-primario">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <line x1="22" y1="2" x2="11" y2="13" />
+              <polygon points="22 2 15 22 11 13 2 9 22 2" />
+            </svg>
+            <span>Solicitar Atendimento</span>
+          </a>
+          <a href="https://wa.me/5575999981593" target="_blank" rel="noopener noreferrer" class="btn-secundario">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+            </svg>
+            <span>Falar no WhatsApp</span>
+          </a>
+        </div>
+
+        <!-- Estatísticas rápidas - ALTERE OS NÚMEROS -->
+        <div class="hero-estatisticas">
+          <div class="hero-stat">
+            <span class="stat-numero">275+</span>
+            <span class="stat-rotulo">Clientes Atendidos</span>
+          </div>
+          <div class="stat-divisor"></div>
+          <div class="hero-stat">
+            <span class="stat-numero">20+</span>
+            <span class="stat-rotulo">Anos de Experiência</span>
+          </div>
+          <div class="stat-divisor"></div>
+          <div class="hero-stat">
+            <span class="stat-numero">95%</span>
+            <span class="stat-rotulo">Satisfação</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Visual orbital com logo -->
+      <div class="hero-visual">
+        <div class="hero-orbita">
+          <div class="anel-orbita anel-1">
+            <div class="icone-orbita icone-orbita-1">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
+                <line x1="8" y1="21" x2="16" y2="21" />
+                <line x1="12" y1="17" x2="12" y2="21" />
+              </svg>
+            </div>
+          </div>
+          <div class="anel-orbita anel-2">
+            <div class="icone-orbita icone-orbita-2">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="8" rx="2" ry="2" />
+                <rect x="2" y="14" width="20" height="8" rx="2" ry="2" />
+                <line x1="6" y1="6" x2="6.01" y2="6" />
+                <line x1="6" y1="18" x2="6.01" y2="18" />
+              </svg>
+            </div>
+          </div>
+          <div class="anel-orbita anel-3">
+            <div class="icone-orbita icone-orbita-3">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="4" y="4" width="16" height="16" rx="2" ry="2" />
+                <rect x="9" y="9" width="6" height="6" />
+                <line x1="9" y1="1" x2="9" y2="4" />
+                <line x1="15" y1="1" x2="15" y2="4" />
+                <line x1="9" y1="20" x2="9" y2="23" />
+                <line x1="15" y1="20" x2="15" y2="23" />
+                <line x1="20" y1="9" x2="23" y2="9" />
+                <line x1="20" y1="14" x2="23" y2="14" />
+                <line x1="1" y1="9" x2="4" y2="9" />
+                <line x1="1" y1="14" x2="4" y2="14" />
+              </svg>
+            </div>
+          </div>
+          <div class="centro-orbita">
+            <img src="img/logo-nogdados.png" alt="NogDados" class="centro-orbita-logo" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Indicador de scroll -->
+    <div class="hero-scroll-indicador">
+      <div class="scroll-linha"></div>
+    </div>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- SOBRE - Seção institucional da empresa         -->
+  <!-- Altere textos, história e valores              -->
+  <!-- ============================================= -->
+  <section id="sobre" class="sobre secao-padding">
+    <div class="container">
+      <div class="secao-cabecalho animar-scroll">
+        <span class="secao-tag">Sobre Nós</span>
+        <h2 class="secao-titulo">Conheça a <span>NogDados</span></h2>
+        <p class="secao-descricao">Tradição e inovação em soluções tecnológicas para empresas e clientes em todo o
+          Brasil.</p>
+      </div>
+
+      <div class="sobre-grid">
+        <!-- Coluna da história -->
+        <div class="sobre-historia animar-scroll">
+          <div class="historia-card card-vidro">
+            <div class="historia-acento"></div>
+            <h3>Nossa História</h3>
+            <p>A <strong>NogDados</strong> nasceu da paixão por tecnologia e do compromisso em oferecer soluções de
+              qualidade. Com anos de experiência no mercado de assistência técnica, nos tornamos referência em
+              manutenção de computadores, suporte em TI, redes e soluções tecnológicas completas.</p>
+            <p>Nossa equipe é formada por profissionais altamente qualificados e certificados, prontos para atender
+              desde pequenos reparos até projetos corporativos complexos. Investimos constantemente em capacitação e nas
+              melhores ferramentas do mercado.</p>
+            <div class="historia-destaques">
+              <div class="historia-destaque"><span class="destaque-icone"><svg width="20" height="20"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 15l-2 5 9-11h-5l2-5-9 11z" />
+                  </svg></span><span>Equipe Certificada</span></div>
+              <div class="historia-destaque"><span class="destaque-icone"><svg width="20" height="20"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                    <circle cx="9" cy="7" r="4" />
+                    <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                  </svg></span><span>Atendimento Humanizado</span></div>
+              <div class="historia-destaque"><span class="destaque-icone"><svg width="20" height="20"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10" />
+                    <polyline points="12 6 12 12 16 14" />
+                  </svg></span><span>Resposta Rápida</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coluna de Missão, Visão, Valores -->
+        <div class="sobre-valores">
+          <div class="valor-card card-vidro animar-scroll">
+            <div class="valor-icone"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <circle cx="12" cy="12" r="10" />
+                <circle cx="12" cy="12" r="6" />
+                <circle cx="12" cy="12" r="2" />
+              </svg></div>
+            <div>
+              <h4>Missão</h4>
+              <p>Oferecer soluções tecnológicas de excelência, garantindo a satisfação e confiança dos nossos clientes.
+              </p>
+            </div>
+          </div>
+          <div class="valor-card card-vidro animar-scroll">
+            <div class="valor-icone"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                <circle cx="12" cy="12" r="3" />
+              </svg></div>
+            <div>
+              <h4>Visão</h4>
+              <p>Ser referência em assistência técnica e soluções em TI na região, reconhecida pela qualidade e
+                inovação.</p>
+            </div>
+          </div>
+          <div class="valor-card card-vidro animar-scroll">
+            <div class="valor-icone"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <path
+                  d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+              </svg></div>
+            <div>
+              <h4>Valores</h4>
+              <p>Compromisso, transparência, ética profissional e dedicação ao cliente em cada atendimento.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- SERVIÇOS - Cards com os serviços oferecidos    -->
+  <!-- Para adicionar um serviço, copie um card       -->
+  <!-- ============================================= -->
+  <section id="servicos" class="servicos secao-padding">
+    <div class="container">
+      <div class="secao-cabecalho animar-scroll">
+        <span class="secao-tag">Serviços</span>
+        <h2 class="secao-titulo">Nossos <span>Serviços</span></h2>
+        <p class="secao-descricao">Soluções completas em tecnologia para atender todas as suas necessidades com
+          excelência.</p>
+      </div>
+
+      <div class="servicos-grid">
+        <!-- Card 1 - Assistência Técnica -->
+        <div class="servico-card card-vidro animar-scroll">
+          <div class="servico-icone"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <rect x="2" y="3" width="20" height="14" rx="2" />
+              <line x1="8" y1="21" x2="16" y2="21" />
+              <line x1="12" y1="17" x2="12" y2="21" />
+            </svg></div>
+          <h3>Assistência Técnica</h3>
+          <p>Diagnóstico e reparo profissional de computadores, notebooks e periféricos com garantia de serviço.</p>
+          <div class="servico-brilho"></div>
+        </div>
+
+        <!-- Card 2 - Formatação e Backup -->
+        <div class="servico-card card-vidro animar-scroll">
+          <div class="servico-icone"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <ellipse cx="12" cy="5" rx="9" ry="3" />
+              <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+              <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+            </svg></div>
+          <h3>Formatação e Backup</h3>
+          <p>Formatação completa, instalação de sistema operacional e backup seguro de todos os seus dados.</p>
+          <div class="servico-brilho"></div>
+        </div>
+
+        <!-- Card 3 - Redes e Internet -->
+        <div class="servico-card card-vidro animar-scroll">
+          <div class="servico-icone"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <circle cx="12" cy="12" r="10" />
+              <line x1="2" y1="12" x2="22" y2="12" />
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+            </svg></div>
+          <h3>Redes e Internet</h3>
+          <p>Configuração de redes Wi-Fi, cabeamento estruturado, servidores e soluções de conectividade.</p>
+          <div class="servico-brilho"></div>
+        </div>
+
+        <!-- Card 4 - Suporte Empresarial -->
+        <div class="servico-card card-vidro animar-scroll">
+          <div class="servico-icone"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <rect x="2" y="7" width="20" height="14" rx="2" ry="2" />
+              <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+            </svg></div>
+          <h3>Suporte Empresarial</h3>
+          <p>Suporte completo em TI para empresas, com atendimento presencial e remoto especializado.</p>
+          <div class="servico-brilho"></div>
+        </div>
+
+        <!-- Card 5 - Venda de Equipamentos -->
+        <div class="servico-card card-vidro animar-scroll">
+          <div class="servico-icone"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <circle cx="9" cy="21" r="1" />
+              <circle cx="20" cy="21" r="1" />
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
+            </svg></div>
+          <h3>Certificado Digital</h3>
+          <p> Compre ou Renove seu certificado conosco e
+            tenha suporte em cada etapa (e-CPF) (e-CNPJ).</p>
+          <div class="servico-brilho"></div>
+        </div>
+
+        <!-- Card 6 - Instalação de Softwares -->
+        <div class="servico-card card-vidro animar-scroll">
+          <div class="servico-icone"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <circle cx="12" cy="12" r="3" />
+              <path
+                d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z" />
+            </svg></div>
+          <h3>Instalação de Softwares</h3>
+          <p>Instalação e configuração de softwares, antivírus, drivers e pacotes profissionais.</p>
+          <div class="servico-brilho"></div>
+        </div>
+
+        <!-- Card 7 - Upgrade de PCs -->
+        <div class="servico-card card-vidro animar-scroll">
+          <div class="servico-icone"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <rect x="4" y="4" width="16" height="16" rx="2" />
+              <rect x="9" y="9" width="6" height="6" />
+              <line x1="9" y1="1" x2="9" y2="4" />
+              <line x1="15" y1="1" x2="15" y2="4" />
+              <line x1="9" y1="20" x2="9" y2="23" />
+              <line x1="15" y1="20" x2="15" y2="23" />
+              <line x1="20" y1="9" x2="23" y2="9" />
+              <line x1="20" y1="14" x2="23" y2="14" />
+              <line x1="1" y1="9" x2="4" y2="9" />
+              <line x1="1" y1="14" x2="4" y2="14" />
+            </svg></div>
+          <h3>Upgrade de PCs</h3>
+          <p>Upgrade de memória RAM, SSD, placa de vídeo e processadores para máximo desempenho.</p>
+          <div class="servico-brilho"></div>
+        </div>
+
+        <!-- Card 8 - Limpeza e Manutenção -->
+        <div class="servico-card card-vidro animar-scroll">
+          <div class="servico-icone"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <path d="M12 3l1.45 3.55L17 8l-3.55 1.45L12 13l-1.45-3.55L7 8l3.55-1.45z" />
+              <path d="M18 14l.9 2.1L21 17l-2.1.9L18 20l-.9-2.1L15 17l2.1-.9z" />
+              <path d="M6 16l.7 1.3L8 18l-1.3.7L6 20l-.7-1.3L4 18l1.3-.7z" />
+            </svg></div>
+          <h3>Limpeza e Manutenção</h3>
+          <p>Limpeza interna, troca de pasta térmica, manutenção preventiva e corretiva completa.</p>
+          <div class="servico-brilho"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- DIFERENCIAIS - Números animados                -->
+  <!-- Altere os números em data-alvo="NÚMERO"        -->
+  <!-- ============================================= -->
+  <section id="diferenciais" class="diferenciais secao-padding">
+    <div class="dif-glow-fundo"></div>
+    <div class="container">
+      <div class="secao-cabecalho animar-scroll">
+        <span class="secao-tag">Diferenciais</span>
+        <h2 class="secao-titulo">Por que escolher a <span>NogDados</span>?</h2>
+        <p class="secao-descricao">Números que refletem nosso compromisso com a excelência e satisfação dos clientes.
+        </p>
+      </div>
+
+      <div class="dif-grid">
+        <!-- Contador 1 - ALTERE data-alvo para mudar o número -->
+        <div class="dif-card card-vidro animar-scroll">
+          <div class="dif-icone"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+              <circle cx="9" cy="7" r="4" />
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+              <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+            </svg></div>
+          <div class="dif-numero" data-alvo="275">0</div>
+          <div class="dif-sufixo">+</div>
+          <div class="dif-rotulo">Clientes Atendidos</div>
+          <div class="dif-linha"></div>
+        </div>
+
+        <!-- Contador 2 -->
+        <div class="dif-card card-vidro animar-scroll">
+          <div class="dif-icone"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <path d="M12 15l-2 5 9-11h-5l2-5-9 11z" />
+            </svg></div>
+          <div class="dif-numero" data-alvo="20">0</div>
+          <div class="dif-sufixo">+</div>
+          <div class="dif-rotulo">Anos de Experiência</div>
+          <div class="dif-linha"></div>
+        </div>
+
+        <!-- Contador 3 -->
+        <div class="dif-card card-vidro animar-scroll">
+          <div class="dif-icone"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <circle cx="12" cy="12" r="10" />
+              <polyline points="12 6 12 12 16 14" />
+            </svg></div>
+          <div class="dif-numero" data-alvo="24">0</div>
+          <div class="dif-sufixo">h</div>
+          <div class="dif-rotulo">Atendimento Rápido</div>
+          <div class="dif-linha"></div>
+        </div>
+
+        <!-- Contador 4 -->
+        <div class="dif-card card-vidro animar-scroll">
+          <div class="dif-icone"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <path d="M3 18v-6a9 9 0 0 1 18 0v6" />
+              <path
+                d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z" />
+            </svg></div>
+          <div class="dif-numero" data-alvo="95">0</div>
+          <div class="dif-sufixo">%</div>
+          <div class="dif-rotulo">Suporte Especializado</div>
+          <div class="dif-linha"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- ATENDIMENTO - Formas de atendimento            -->
+  <!-- ALTERE O NÚMERO DO WHATSAPP no botão           -->
+  <!-- ============================================= -->
+  <section id="atendimento" class="atendimento secao-padding">
+    <div class="container">
+      <div class="secao-cabecalho animar-scroll">
+        <span class="secao-tag">Atendimento</span>
+        <h2 class="secao-titulo">Como podemos <span>atender você</span></h2>
+        <p class="secao-descricao">Diversas formas de atendimento para sua comodidade e agilidade.</p>
+      </div>
+
+      <div class="atend-grid">
+        <div class="atend-card card-vidro animar-scroll">
+          <div class="atend-tag">Presencial</div>
+          <div class="atend-icone"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg></div>
+          <h3>Atendimento Presencial</h3>
+          <p>Visita técnica no local com diagnóstico e reparo imediato. Atendemos em domicílio e empresas.</p>
+        </div>
+
+        <div class="atend-card card-vidro animar-scroll">
+          <div class="atend-tag">Online</div>
+          <div class="atend-icone"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <rect x="2" y="3" width="20" height="14" rx="2" />
+              <line x1="8" y1="21" x2="16" y2="21" />
+              <line x1="12" y1="17" x2="12" y2="21" />
+            </svg></div>
+          <h3>Suporte Remoto</h3>
+          <p>Acesso remoto seguro para resolver problemas de software, configurações e otimizações à distância.</p>
+        </div>
+
+        <div class="atend-card card-vidro animar-scroll">
+          <div class="atend-tag">Corporativo</div>
+          <div class="atend-icone"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <rect x="2" y="7" width="20" height="14" rx="2" />
+              <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+            </svg></div>
+          <h3>Atendimento Empresarial</h3>
+          <p>Planos de suporte contínuo para empresas com SLA garantido e equipe dedicada.</p>
+        </div>
+
+        <div class="atend-card card-vidro animar-scroll">
+          <div class="atend-tag">Rápido</div>
+          <div class="atend-icone"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <path
+                d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+            </svg></div>
+          <h3>Orçamento via WhatsApp</h3>
+          <p>Solicite seu orçamento de forma rápida e prática diretamente pelo WhatsApp.</p>
+        </div>
+      </div>
+
+      <div class="atend-cta animar-scroll">
+        <a href="https://wa.me/5575999981593" target="_blank" rel="noopener noreferrer" class="btn-primario">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path
+              d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+          </svg>
+          <span>Solicitar Orçamento pelo WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- PROGRAMAS PRÓPRIOS - Softwares da NogDados     -->
+  <!-- Altere nome, descrição e funcionalidades       -->
+  <!-- ============================================= -->
+  <section id="programas" class="programas secao-padding">
+    <div class="programas-glow-fundo"></div>
+    <div class="container">
+      <div class="secao-cabecalho animar-scroll">
+        <span class="secao-tag">Programas Próprios</span>
+        <h2 class="secao-titulo">Soluções <span>Desenvolvidas por Nós</span></h2>
+        <p class="secao-descricao">Softwares exclusivos criados pela NogDados para atender necessidades específicas do
+          mercado.</p>
+      </div>
+
+      <div class="programas-grid">
+        <!-- Programa 1 - Siscom -->
+        <div class="programa-card card-vidro animar-scroll">
+          <div class="programa-cabecalho">
+            <div class="programa-icone"><svg width="30" height="30" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="14" rx="2" />
+                <line x1="8" y1="21" x2="16" y2="21" />
+                <line x1="12" y1="17" x2="12" y2="21" />
+              </svg></div>
+            <div>
+              <h3>Siscom</h3><span class="programa-tagline">Sistema Comercial Completo</span>
+            </div>
+          </div>
+          <p class="programa-desc">Sistema de gestão comercial desenvolvido pela NogDados para automação de vendas,
+            controle de estoque e relatórios gerenciais. Solução robusta e personalizada para
+            o seu negócio.</p>
+          <div class="programa-funcionalidades">
+            <span class="programa-func">Controle de Estoque</span>
+            <span class="programa-func">Relatórios Gerenciais</span>
+            <span class="programa-func">PDV Integrado</span>
+          </div>
+        </div>
+
+        <!-- Programa 2 - Rural Control Online -->
+        <div class="programa-card card-vidro animar-scroll">
+          <div class="programa-cabecalho">
+            <div class="programa-icone"><svg width="30" height="30" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="2" y1="12" x2="22" y2="12" />
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+              </svg></div>
+            <div>
+              <h3>Rural Control Online</h3><span class="programa-tagline">Gestão Rural na Nuvem</span>
+            </div>
+          </div>
+          <p class="programa-desc">Plataforma online para gestão rural completa. Acesse de qualquer lugar, controle
+            propriedades, rebanhos, produção agrícola e financeiro com segurança e praticidade na nuvem.</p>
+          <div class="programa-funcionalidades">
+            <span class="programa-func">Acesso Online</span>
+            <span class="programa-func">Gestão de Socios</span>
+            <span class="programa-func">Controle Financeiro</span>
+            <span class="programa-func">Relatórios em Tempo Real</span>
+          </div>
+        </div>
+
+        <!-- Programa 3 - Rural Control Offline -->
+        <div class="programa-card card-vidro animar-scroll">
+          <div class="programa-cabecalho">
+            <div class="programa-icone"><svg width="30" height="30" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg></div>
+            <div>
+              <h3>Rural Control Offline</h3><span class="programa-tagline">Gestão Rural sem Internet</span>
+            </div>
+          </div>
+          <p class="programa-desc">Versão desktop do Rural Control para regiões sem acesso à internet. Todas as
+            funcionalidades da versão online com sincronização automática quando houver conexão disponível.</p>
+          <div class="programa-funcionalidades">
+            <span class="programa-func">Funciona sem Internet</span>
+            <span class="programa-func">Sincronização Automática</span>
+            <span class="programa-func">Backup Local</span>
+            <span class="programa-func">Instalação Simples</span>
+          </div>
+        </div>
+
+        <!-- Programa 4 - Sindicato de Pescadores -->
+        <div class="programa-card card-vidro animar-scroll">
+          <div class="programa-cabecalho">
+            <div class="programa-icone"><svg width="30" height="30" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="5" r="3" />
+                <line x1="12" y1="22" x2="12" y2="8" />
+                <path d="M5 12H2a10 10 0 0 0 20 0h-3" />
+              </svg></div>
+            <div>
+              <h3>Sistema para Sindicato de Pescadores</h3><span class="programa-tagline">Gestão Sindical
+                Especializada</span>
+            </div>
+          </div>
+          <p class="programa-desc">Sistema exclusivo para sindicatos e colônias de pescadores. Controle de associados,
+            carteirinhas, documentação, contribuições e relatórios para órgãos reguladores.</p>
+          <div class="programa-funcionalidades">
+            <span class="programa-func">Cadastro de Associados</span>
+            <span class="programa-func">Emissão de Carteirinhas</span>
+            <span class="programa-func">Controle de Contribuições</span>
+            <span class="programa-func">Relatórios Oficiais</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="programas-cta animar-scroll">
+        <a href="https://wa.me/5575997085846" target="_blank" rel="noopener noreferrer" class="btn-primario">
+          <span>Solicitar Demonstração</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- PARCEIROS - Sistemas parceiros                 -->
+  <!-- Altere nome, descrição e links                 -->
+  <!-- ============================================= -->
+  <section id="parceiros" class="parceiros secao-padding">
+    <div class="container">
+      <div class="secao-cabecalho animar-scroll">
+        <span class="secao-tag">Parceiros</span>
+        <h2 class="secao-titulo">Sistemas <span>Parceiros</span></h2>
+        <p class="secao-descricao">Trabalhamos com os melhores sistemas do mercado para oferecer soluções completas ao
+          seu negócio.</p>
+      </div>
+
+      <div class="parceiros-grid">
+        <a href="https://hotlinetecnologia.com.br" target="_blank" rel="noopener noreferrer"
+          class="parceiro-card card-vidro animar-scroll">
+          <div class="parceiro-logo"><span class="parceiro-iniciais"><img src="https://media.licdn.com/dms/image/v2/C4E0BAQHUU3VTwTI95Q/company-logo_200_200/company-logo_200_200/0/1630654638196?e=2147483647&v=beta&t=l53dfH0PYfllwZrcoyOWVTLcBVtswVEh2yJ9r0ZQm4Y" alt=""></span></div>
+          <div class="parceiro-info">
+            <h3>Hotline Tecnologia</h3>
+            <p>Soluções em automação comercial, PDV e sistemas integrados para varejo e food service.</p>
+          </div>
+        </a>
+
+        <a href="https://digisat.com.br" target="_blank" rel="noopener noreferrer"
+          class="parceiro-card card-vidro animar-scroll">
+          <div class="parceiro-logo"><span class="parceiro-iniciais"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJe5z5EB2uw2n2DM-l-tIqe_qP9MQyrCIwSw&s" alt=""></span></div>
+          <div class="parceiro-info">
+            <h3>Digisat</h3>
+            <p>Sistemas de gestão empresarial, ERP, automação e controle para diversos segmentos.</p>
+          </div>
+        </a>
+
+        <a href="https://prodo.com.br" target="_blank" rel="noopener noreferrer"
+          class="parceiro-card card-vidro animar-scroll">
+          <div class="parceiro-logo"><span class="parceiro-iniciais"><img src="https://media.licdn.com/dms/image/v2/C560BAQEh_Vg14Rg5GQ/company-logo_200_200/company-logo_200_200/0/1630651584800?e=2147483647&v=beta&t=-thmXpIJ-mJEKoWlL6VR9KVGA7Zx6G6SlTOY6PhFU58" alt=""></span></div>
+          <div class="parceiro-info">
+            <h3>Prodo Sistemas</h3>
+            <p>Plataforma completa de gestão empresarial com soluções inteligentes para seu negócio.</p>
+          </div>
+        </a>
+
+        <a href="https://facilsistemas.com.br/" target="_blank" rel="noopener noreferrer"
+          class="parceiro-card card-vidro animar-scroll">
+          <div class="parceiro-logo"><span class="parceiro-iniciais"><img src="https://media.licdn.com/dms/image/v2/C4D0BAQFDI2PpdBMLcQ/company-logo_200_200/company-logo_200_200/0/1670584617892/facilsistemas_logo?e=2147483647&v=beta&t=lR6R68lZd1wbvpqgMsMyy_5mWJ6c6q8gq_xivhAmxc4" alt=""></span></div>
+          <div class="parceiro-info">
+            <h3>Fácil Sistemas</h3>
+            <p>Sistema completo de gestão que organiza vendas, estoque e financeiro para você focar no que importa: crescer.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- GALERIA - Fotos da empresa e equipamentos      -->
+  <!-- Altere as URLs das imagens no src=""            -->
+  <!-- ============================================= -->
+  <section id="galeria" class="galeria secao-padding">
+    <div class="container">
+      <div class="secao-cabecalho animar-scroll">
+        <span class="secao-tag">Galeria</span>
+        <h2 class="secao-titulo">Nossa <span>Estrutura</span></h2>
+        <p class="secao-descricao">Conheça nosso espaço e equipamentos profissionais.</p>
+      </div>
+
+      <div class="galeria-grid">
+        <!-- ALTERE as imagens abaixo com fotos reais da empresa -->
+        <div class="galeria-item animar-scroll" onclick="abrirLightbox(0)">
+          <img src="https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?w=600&h=400&fit=crop"
+            alt="Manutenção de computador" loading="lazy" />
+          <div class="galeria-overlay"><span>Ver Imagem</span></div>
+        </div>
+        <div class="galeria-item animar-scroll" onclick="abrirLightbox(1)">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&h=450&fit=crop"
+            alt="Componentes eletrônicos" loading="lazy" />
+          <div class="galeria-overlay"><span>Ver Imagem</span></div>
+        </div>
+        <div class="galeria-item animar-scroll" onclick="abrirLightbox(2)">
+          <img src="https://images.unsplash.com/photo-1563770660941-20978e870e26?w=600&h=400&fit=crop"
+            alt="Bancada técnica" loading="lazy" />
+          <div class="galeria-overlay"><span>Ver Imagem</span></div>
+        </div>
+        <div class="galeria-item animar-scroll" onclick="abrirLightbox(3)">
+          <img src="https://images.unsplash.com/photo-1591799265444-d66432b91588?w=600&h=500&fit=crop"
+            alt="Equipamentos de rede" loading="lazy" />
+          <div class="galeria-overlay"><span>Ver Imagem</span></div>
+        </div>
+        <div class="galeria-item animar-scroll" onclick="abrirLightbox(4)">
+          <img src="https://images.unsplash.com/photo-1562408590-e32931084e23?w=600&h=400&fit=crop"
+            alt="Servidor profissional" loading="lazy" />
+          <div class="galeria-overlay"><span>Ver Imagem</span></div>
+        </div>
+        <div class="galeria-item animar-scroll" onclick="abrirLightbox(5)">
+          <img src="https://images.unsplash.com/photo-1587831990711-23ca6441447b?w=600&h=450&fit=crop"
+            alt="Reparação de placa" loading="lazy" />
+          <div class="galeria-overlay"><span>Ver Imagem</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lightbox (visualizador de imagem) -->
+    <div id="lightbox" class="lightbox" onclick="fecharLightbox()">
+      <button class="lb-fechar" onclick="fecharLightbox()">&times;</button>
+      <button class="lb-nav lb-anterior" onclick="event.stopPropagation(); navegarLightbox(-1)">&#10094;</button>
+      <img id="lightbox-img" src="" alt="" onclick="event.stopPropagation()" />
+      <button class="lb-nav lb-proximo" onclick="event.stopPropagation(); navegarLightbox(1)">&#10095;</button>
+    </div>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- DEPOIMENTOS - Avaliações de clientes           -->
+  <!-- Altere nomes, profissões e textos              -->
+  <!-- ============================================= -->
+  <section id="depoimentos" class="depoimentos secao-padding">
+    <div class="container">
+      <div class="secao-cabecalho animar-scroll">
+        <span class="secao-tag">Depoimentos</span>
+        <h2 class="secao-titulo">O que nossos <span>clientes dizem</span></h2>
+        <p class="secao-descricao">A satisfação dos nossos clientes é o nosso maior orgulho.</p>
+      </div>
+
+      <div class="depoimentos-grid">
+        <!-- Depoimento 1 - ALTERE nome, profissão e texto -->
+        <div class="depoimento-card card-vidro animar-scroll">
+          <div class="estrelas">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="depoimento-texto">"A NogDados transformou a infraestrutura de TI da minha empresa. Atendimento
+            impecável e profissionais extremamente qualificados. Recomendo sem hesitar!"</p>
+          <div class="depoimento-autor">
+            <div class="autor-avatar">CE</div>
+            <div>
+              <div class="autor-nome">Carlos Eduardo</div>
+              <div class="autor-cargo">Empresário</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="depoimento-card card-vidro animar-scroll">
+          <div class="estrelas">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="depoimento-texto">"Meu notebook estava lento e com problemas graves. A equipe fez um upgrade
+            completo e agora funciona como novo. Serviço rápido e preço justo!"</p>
+          <div class="depoimento-autor">
+            <div class="autor-avatar">AP</div>
+            <div>
+              <div class="autor-nome">Ana Paula Silva</div>
+              <div class="autor-cargo">Designer Gráfica</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="depoimento-card card-vidro animar-scroll">
+          <div class="estrelas">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="depoimento-texto">"Excelente suporte remoto! Resolveram o problema do meu servidor em minutos. O
+            atendimento via WhatsApp é super prático e eficiente."</p>
+          <div class="depoimento-autor">
+            <div class="autor-avatar">RM</div>
+            <div>
+              <div class="autor-nome">Roberto Mendes</div>
+              <div class="autor-cargo">Contador</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="depoimento-card card-vidro animar-scroll">
+          <div class="estrelas">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="depoimento-texto">"Precisei de formatação e backup urgente. A NogDados atendeu rapidamente e
+            recuperou todos os meus arquivos. Profissionais de confiança!"</p>
+          <div class="depoimento-autor">
+            <div class="autor-avatar">FC</div>
+            <div>
+              <div class="autor-nome">Fernanda Costa</div>
+              <div class="autor-cargo">Professora</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="depoimento-card card-vidro animar-scroll">
+          <div class="estrelas">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="depoimento-texto">"Montaram uma rede completa para meu home office. Qualidade excepcional no
+            cabeamento e configuração. Muito satisfeito com o resultado final!"</p>
+          <div class="depoimento-autor">
+            <div class="autor-avatar">MO</div>
+            <div>
+              <div class="autor-nome">Marcos Oliveira</div>
+              <div class="autor-cargo">Desenvolvedor</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="depoimento-card card-vidro animar-scroll">
+          <div class="estrelas">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="depoimento-texto">"Atendimento humanizado e extremamente profissional. A equipe é paciente, explica
+            tudo e resolve com maestria. Nota 10!"</p>
+          <div class="depoimento-autor">
+            <div class="autor-avatar">JS</div>
+            <div>
+              <div class="autor-nome">Juliana Santos</div>
+              <div class="autor-cargo">Advogada</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- CONTATO - Formulário e informações             -->
+  <!-- ALTERE: WhatsApp, telefone, email, endereço    -->
+  <!-- ALTERE: Link do Google Maps no iframe          -->
+  <!-- ============================================= -->
+  <section id="contato" class="contato secao-padding">
+    <div class="container">
+      <div class="secao-cabecalho animar-scroll">
+        <span class="secao-tag">Contato</span>
+        <h2 class="secao-titulo">Entre em <span>Contato</span></h2>
+        <p class="secao-descricao">Estamos prontos para atender você. Entre em contato e solicite seu orçamento.</p>
+      </div>
+
+      <div class="contato-grid">
+        <!-- Coluna de informações -->
+        <div class="contato-info animar-scroll">
+          <div class="info-cards">
+            <!-- ALTERE os dados de contato abaixo -->
+            <a href="https://wa.me/5575997085846" target="_blank" rel="noopener noreferrer"
+              class="info-card card-vidro">
+              <div class="info-icone"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                </svg></div>
+              <div>
+                <div class="info-rotulo">WhatsApp Suporte 24h</div>
+                <div class="info-valor">(75) 9 9708-5846</div>
+              </div>
+            </a>
+            <a href="https://wa.me/5575999981593" class="info-card card-vidro">
+              <div class="info-icone"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg></div>
+              <div>
+                <div class="info-rotulo">Telefone Financeiro</div>
+                <div class="info-valor">(75) 9 9998-1593</div>
+              </div>
+            </a>
+            <a href="mailto:contato@nogdados.com.br" class="info-card card-vidro">
+              <div class="info-icone"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg></div>
+              <div>
+                <div class="info-rotulo">E-mail</div>
+                <div class="info-valor">contato@nogdados.com.br</div>
+              </div>
+            </a>
+            <div class="info-card card-vidro">
+              <div class="info-icone"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg></div>
+              <div>
+                <div class="info-rotulo">Endereço</div>
+                <div class="info-valor">Praça da Bandeira, 392 - Centro, Euclides da Cunha - Bahia</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Redes sociais - ALTERE os links -->
+          <div class="redes-sociais">
+            <a href="https://wa.me/5575999981593" target="_blank" rel="noopener noreferrer" class="rede-social"
+              aria-label="WhatsApp"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+              </svg></a>
+            <a href="https://instagram.com/nogdados" target="_blank" rel="noopener noreferrer" class="rede-social"
+              aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg></a>
+            <a href="https://facebook.com/nogdados" target="_blank" rel="noopener noreferrer" class="rede-social"
+              aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+              </svg></a>
+          </div>
+
+          <!-- Google Maps - ALTERE o link do iframe para seu endereço real -->
+          <div class="contato-mapa">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3922.9061472298017!2d-39.015921!3d-10.5080581!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x70d8cea1011cf9f%3A0x98333e8ea154fd71!2sNog%20Dados%20sistemas!5e0!3m2!1spt-BR!2sbr!4v1778717323868!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+
+        <!-- Formulário de contato -->
+        <div class="contato-formulario-wrapper animar-scroll">
+          <form id="formulario-contato" class="contato-formulario card-vidro">
+            <h3>Envie sua mensagem</h3>
+            <div class="form-grupo">
+              <input type="text" id="form-nome" placeholder="Seu nome completo" required />
+            </div>
+            <div class="form-linha">
+              <div class="form-grupo">
+                <input type="email" id="form-email" placeholder="Seu e-mail" required />
+              </div>
+              <div class="form-grupo">
+                <input type="tel" id="form-telefone" placeholder="Seu telefone" />
+              </div>
+            </div>
+            <div class="form-grupo">
+              <textarea id="form-mensagem" placeholder="Descreva o que você precisa..." rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn-primario form-enviar">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="22" y1="2" x2="11" y2="13" />
+                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+              </svg>
+              <span>Enviar Mensagem</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- RODAPÉ - Informações finais do site            -->
+  <!-- Altere links, horários e dados de contato      -->
+  <!-- ============================================= -->
+  <footer class="rodape">
+    <div class="rodape-glow"></div>
+    <div class="container">
+      <div class="rodape-grid">
+        <!-- Coluna da marca -->
+        <div class="rodape-marca">
+          <div class="rodape-logo">
+            <img src="img/logo-nogdados.png" alt="NogDados" class="rodape-logo-img" />
+          </div>
+          <p>Soluções inteligentes em tecnologia. Assistência técnica profissional, manutenção e suporte especializado.
+          </p>
+          <div class="rodape-redes">
+            <a href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg
+                width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+              </svg></a>
+            <a href="https://instagram.com/nogdados" target="_blank" rel="noopener noreferrer"
+              aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg></a>
+            <a href="https://facebook.com/nogdados" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg
+                width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+              </svg></a>
+          </div>
+        </div>
+
+        <!-- Links rápidos -->
+        <div class="rodape-links">
+          <h4>Links Rápidos</h4>
+          <ul>
+            <li><a href="#hero">Início</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </div>
+
+        <!-- Serviços -->
+        <div class="rodape-links">
+          <h4>Serviços</h4>
+          <ul>
+            <li><a href="#servicos">Assistência Técnica</a></li>
+            <li><a href="#servicos">Formatação e Backup</a></li>
+            <li><a href="#servicos">Redes e Internet</a></li>
+            <li><a href="#servicos">Suporte Empresarial</a></li>
+          </ul>
+        </div>
+
+        <!-- Informações - ALTERE horários e dados -->
+        <div class="rodape-links">
+          <h4>Informações</h4>
+          <ul>
+            <li><span>Seg - Sex: 8h às 18h</span></li>
+            <li><span>Sáb: 8h às 12h</span></li>
+            <li><a href="mailto:contato@nogdados.com.br">contato@nogdados.com.br</a></li>
+            <li><a href="https://wa.me/5575999981593" target="_blank" rel="noopener noreferrer">(75) 9 9998-1593</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="rodape-inferior">
+        <p>&copy; 2026 NogDados - Informatizando sua Empresa. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================= -->
+  <!-- BOTÃO FLUTUANTE DO WHATSAPP                    -->
+  <!-- ALTERE O NÚMERO DO WHATSAPP no href            -->
+  <!-- ============================================= -->
+  <a href="https://wa.me/5575999981593" target="_blank" rel="noopener noreferrer" class="whatsapp-flutuante"
+    aria-label="Fale conosco pelo WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+      <path
+        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+    </svg>
+    <span class="wa-tooltip">Fale Conosco</span>
+  </a>
+
+  <!-- ============================================= -->
+  <!-- ARQUIVOS JAVASCRIPT (FUNCIONALIDADES)          -->
+  <!-- ============================================= -->
+  <script src="js/particulas.js"></script> <!-- Animação de partículas do fundo -->
+  <script src="js/principal.js"></script> <!-- Funções principais do site -->
+</body>
+
+</html>

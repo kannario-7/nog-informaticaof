@@ -1,0 +1,98 @@
+/* ============================================= */
+/* DIFERENCIAIS - Números animados da empresa     */
+/* ============================================= */
+/* Contadores que animam de 0 até o número final  */
+/* Os números são definidos em data-alvo no HTML  */
+/* ============================================= */
+
+.diferenciais {
+  position: relative;
+  background: linear-gradient(180deg, #0d0d0d, #0a0a0a);
+  overflow: hidden;
+}
+
+/* Efeito de brilho no fundo */
+.dif-glow-fundo {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 600px;
+  height: 400px;
+  background: radial-gradient(ellipse, rgba(10, 77, 155, 0.1) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+/* Grid: 4 colunas para os contadores */
+.dif-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+/* Card de cada contador */
+.dif-card {
+  padding: 40px 24px;
+  text-align: center;
+  position: relative;
+}
+
+.dif-card:hover {
+  border-color: rgba(29, 161, 242, 0.4);
+  transform: translateY(-5px);
+  box-shadow: 0 0 40px rgba(29, 161, 242, 0.1);
+}
+
+/* Ícone do contador */
+.dif-icone {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 20px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(10, 77, 155, 0.25), rgba(29, 161, 242, 0.1));
+  border: 1px solid rgba(29, 161, 242, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--azul-claro);
+}
+
+/* Número grande animado */
+/* Altere font-size para mudar o tamanho do número */
+.dif-numero {
+  font-family: var(--fonte-display);
+  font-size: 2.8rem;
+  font-weight: 800;
+  background: var(--gradiente-primario);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  display: inline;
+}
+
+/* Sufixo do número (+, %, h, etc.) */
+.dif-sufixo {
+  font-family: var(--fonte-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--azul-claro);
+  display: inline;
+  margin-left: 2px;
+}
+
+/* Rótulo abaixo do número */
+.dif-rotulo {
+  margin-top: 8px;
+  font-size: 0.88rem;
+  color: var(--cinza-claro);
+  font-weight: 500;
+}
+
+/* Linha decorativa na parte inferior */
+.dif-linha {
+  width: 40px;
+  height: 2px;
+  background: var(--gradiente-primario);
+  margin: 16px auto 0;
+  border-radius: 1px;
+}

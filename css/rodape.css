@@ -1,0 +1,116 @@
+/* ============================================= */
+/* RODAPÉ - Informações finais do site            */
+/* ============================================= */
+/* Links, redes sociais e copyright               */
+/* ============================================= */
+
+.rodape {
+  background: #0a0a0a;
+  padding: 60px 0 30px;
+  position: relative;
+  border-top: 1px solid rgba(29, 161, 242, 0.08);
+}
+
+/* Efeito de brilho no topo do rodapé */
+.rodape-glow {
+  position: absolute;
+  top: -100px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 600px;
+  height: 200px;
+  background: radial-gradient(ellipse, rgba(29, 161, 242, 0.05) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+/* Grid: 4 colunas */
+.rodape-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 50px;
+}
+
+/* --- MARCA (logo e descrição) --- */
+.rodape-logo {
+  margin-bottom: 16px;
+}
+
+.rodape-logo-img {
+  height: 50px;
+  width: auto;
+  object-fit: contain;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 8px 14px;
+  border-radius: 10px;
+}
+
+.rodape-marca p {
+  font-size: 0.88rem;
+  color: var(--cinza-claro);
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+/* Redes sociais do rodapé */
+.rodape-redes {
+  display: flex;
+  gap: 10px;
+}
+
+.rodape-redes a {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: rgba(29, 161, 242, 0.08);
+  border: 1px solid rgba(29, 161, 242, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--azul-claro);
+  transition: all 0.3s ease;
+}
+
+.rodape-redes a:hover {
+  background: var(--gradiente-primario);
+  color: #fff;
+  border-color: transparent;
+}
+
+/* --- LINKS --- */
+.rodape-links h4 {
+  font-family: var(--fonte-display);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--branco);
+  margin-bottom: 18px;
+}
+
+.rodape-links ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.rodape-links a,
+.rodape-links span {
+  font-size: 0.85rem;
+  color: var(--cinza-claro);
+  transition: color 0.3s;
+}
+
+.rodape-links a:hover {
+  color: var(--azul-claro);
+}
+
+/* --- PARTE INFERIOR (copyright) --- */
+.rodape-inferior {
+  border-top: 1px solid rgba(29, 161, 242, 0.08);
+  padding-top: 24px;
+  text-align: center;
+}
+
+.rodape-inferior p {
+  font-size: 0.82rem;
+  color: var(--cinza-claro);
+}
